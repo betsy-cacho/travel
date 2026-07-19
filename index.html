@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bay Area Three Day Guide</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background-color: #f8f4ef;
+            color: #4b4b4b;
+            font-family: Georgia, serif;
+        }
+
+        /* Top of the website */
+
+        header {
+            text-align: center;
+            padding: 70px 20px 50px;
+            background-color: #e9eee8;
+        }
+
+        .main-title {
+            margin: 0;
+            font-size: 65px;
+            font-weight: bold;
+            letter-spacing: 4px;
+            color: #38453d;
+        }
+
+        .subtitle {
+            margin-top: 10px;
+            font-family: "Brush Script MT", "Segoe Script", cursive;
+            font-size: 35px;
+            font-weight: normal;
+            color: #7a8d80;
+        }
+
+        /* Main page container */
+
+        main {
+            width: 90%;
+            max-width: 900px;
+            margin: auto;
+            padding-bottom: 60px;
+        }
+
+        /* Each day */
+
+        .day-section {
+            margin-top: 70px;
+        }
+
+        .day-title {
+            text-align: center;
+            font-family: "Brush Script MT", "Segoe Script", cursive;
+            font-size: 48px;
+            font-weight: normal;
+            color: #718276;
+            margin-bottom: 30px;
+        }
+
+        /* Each itinerary box */
+
+        .itinerary-box {
+            background-color: white;
+            margin: 25px 0;
+            padding: 30px;
+            border-radius: 18px;
+            border: 1px solid #ddd7cf;
+            box-shadow: 0 5px 14px rgba(0, 0, 0, 0.08);
+        }
+
+        .itinerary-box h3 {
+            margin-top: 0;
+            font-family: "Brush Script MT", "Segoe Script", cursive;
+            font-size: 30px;
+            font-weight: normal;
+            color: #7a8d80;
+        }
+
+        .itinerary-box p {
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        /* Blank spaces */
+
+        .blank {
+            display: inline-block;
+            min-width: 220px;
+            border-bottom: 1px solid #7a7a7a;
+            margin: 0 6px;
+        }
+
+        .small-blank {
+            display: inline-block;
+            min-width: 140px;
+            border-bottom: 1px solid #7a7a7a;
+            margin: 0 6px;
+        }
+
+        /* Map placeholder */
+
+        .map-placeholder {
+            width: 100%;
+            min-height: 230px;
+            margin-top: 25px;
+            padding: 20px;
+            border: 2px dashed #aab7ad;
+            border-radius: 15px;
+            background-color: #f7faf7;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            text-align: center;
+            color: #839087;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Activities */
+
+        .activity-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .activity-card {
+            flex: 1;
+            min-width: 220px;
+            background-color: #f7faf7;
+            padding: 20px;
+            border-radius: 14px;
+            border: 1px solid #dce3dd;
+        }
+
+        .activity-card h4 {
+            margin-top: 0;
+            color: #596c60;
+            font-size: 20px;
+        }
+
+        /* Footer */
+
+        footer {
+            text-align: center;
+            background-color: #e9eee8;
+            color: #718276;
+            padding: 30px;
+            font-family: "Brush Script MT", "Segoe Script", cursive;
+            font-size: 24px;
+        }
+
+        /* Phone layout */
+
+        @media screen and (max-width: 600px) {
+            .main-title {
+                font-size: 44px;
+            }
+
+            .subtitle {
+                font-size: 28px;
+            }
+
+            .day-title {
+                font-size: 40px;
+            }
+
+            .itinerary-box {
+                padding: 22px;
+            }
+
+            .blank,
+            .small-blank {
+                display: block;
+                width: 100%;
+                min-width: 0;
+                margin: 15px 0;
+            }
+
+            .activity-card {
+                min-width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1 class="main-title">BAY AREA</h1>
+
+        <h2 class="subtitle">your three day guide</h2>
+    </header>
+
+    <main>
+
+        <!-- DAY ONE -->
+
+        <section class="day-section">
+
+            <h2 class="day-title">Day 1</h2>
+
+            <div class="itinerary-box">
+                <h3>Where to Stay</h3>
+
+                <p>
+                    Stay at
+                    <span class="blank"></span>
+                </p>
+
+                <p>
+                    or choose
+                    <span class="blank"></span>
+                </p>
+
+                <p>
+                    Hotel or Airbnb address:
+                    <span class="blank"></span>
+                </p>
+
+                <div class="map-placeholder">
+                    Add the Google Map for the hotel or Airbnb here
+                </div>
+            </div>
+
+            <div class="itinerary-box">
+                <h3>Breakfast</h3>
+
+                <p>
+                    Have breakfast at
+                    <span class="blank"></span>
+                </p>
+
+                <p>
+                    Try the
+                    <span class="blank"></span>
+                </p>
+
+                <p>
+                    Address:
+                    <span class="blank"></span>
+                </p>
+
+                <div class="map-placeholder">
+                    Add the breakfast restaurant Google Map here
+                </div>
+            </div>
+
+            <div class="itinerary-box">
+                <h3>Morning Activities</h3>
+
+                <div class="activity-container">
+
+                    <div class="activity-card">
+                        <h4>Activity One</h4>
+
+                        <p>
+                            Visit:
+                            <span class="small-blank"></span>
+                        </p>
+
+                        <p>
+                            Time:
+                            <span class="small-blank"></span>
+                        </p>
+
+                        <p>
+                            Address:
+                            <span class="small-blank"></span>
+                        </p>
+                    </div>
+
+                    <div class="activity-card">
+                        <h4>Activity Two</h4>
+
+                        <p>
+                            Visit:
+                            <span class="small-blank"></span>
+                        </p>
+
+                        <p>
+                            Time:
+                            <span class="small-blank"></span>
+                        </p>
+
+                        <p>
+                            Address:
+                            <span class="small-blank"></span>
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="map-placeholder">
+                    Add a Google Map for the morning activity here
+                </div>
+            </div>
+
+            <div class="itinerary-box">
+                <h3>Lunch</h3>
+
+                <p>
+                    Have lunch at
+                    <span class="blank"></span>
+                </p>
+
+                <p>
+                    Recommended meal:
+                    <span class="blank"></span>
+                </p>
+
+                <p>
+                    Address:
+                    <span class="blank"></span>
+                </p>
+
+                <div class="map-placeholder">
+                    Add the lunch restaurant Google Map here
+                </div>
+            </div>
+
+            <div class="itinerary-box">
+                <h3>Afternoon Activities</h3>
+
+                <div class="activity-container">
+
+                    <div class="activity-card">
+                        <h4>Activity Three</h4>
+
+                        <p>
+                            Visit:
+                            <span class="small-blank"></span>
+                        </p>
+
+                        <p>
+                            Time:
+                            <span class="small-blank"></span>
+                        </p>
+                    </div>
+
+                    <div class="activity-card">
+                        <h4>Activity Four</h4>
+
+                        <p>
+                            Visit:
+                            <span class="small-blank"></span>
+                        </p>
+
+                        <p>
+                            Time:
+                            <span class="small-blank"></span>
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="map-placeholder">
+                    Add a Google Map for the afternoon activity here
+                </div>
+            </div>
+
+            <div class="itinerary-box">
+                <h3>Dinner</h3>
+
+                <p>
+                    End the day with dinner at
+                    <span class="blank"></span>
+                </p>
+
+                <p>
+                    Recommended meal:
+                    <span class="blank"></span>
+                </p>
+
+                <p>
+                    Address:
+                    <span class="blank"></span>
+                </p>
+
+                <div class="map-placeholder">
+                    Add the dinner restaurant Google Map here
+                </div>
+            </div>
+
+        </section>
+
+        <!-- DAY TWO -->
+
+        <section class="day-section">
+
+            <h2 class="day-title">Day 2</h2>
+
+            <div class="itinerary-box">
+                <h3>Breakfast</h3>
+
+                <p>
+                    Have breakfast at
+                    <span class="blank"></span>
+                </p>
+
+                <p>
+                    Address:
+                    <span class="blank"></span>
+                </p>
+
+                <div class="map-placeholder">
+                    Add the breakfast restaurant Google Map here
+                </div>
+            </div>
+
+            <div class="itinerary-box">
+                <h3>Today's Activities</h3>
+
+                <div class="activity-container">
+
+                    <div class="activity-card">
+                        <h4>Morning</h4>
+
+                        <p>
+                            Visit:
+                            <span class="small-blank"></span>
+                        </p>
+
+                        <p>
+                            Time:
+                            <span class="small-blank"></span>
+                        </p>
+                    </div>
+
+                    <div class="activity-card">
+                        <h4>Afternoon</h4>
+
+                        <p>
+                            Visit:
+                            <span class="small-blank"></span>
+                        </p>
+
+                        <p>
+                            Time:
+                            <span class="small-blank"></span>
+                        </p>
+                    </div>
+
+                    <div class="activity-card">
+                        <h4>Evening</h4>
+
+                        <p>
+                            Visit:
+                            <span class="small-blank"></span>
+                        </p>
+
+                        <p>
+                            Time:
+                            <span class="small-blank"></span>
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="map-placeholder">
+                    Add today's activity Google Map here
+                </div>
+            </div>
+
+            <div class="itinerary-box">
+                <h3>Food Stops</h3>
+
+                <p>
+                    Lunch at
+                    <span class="blank"></span>
+                </p>
+
+                <p>
+                    Dinner at
+                    <span class="blank"></span>
+                </p>
+
+                <p>
+                    Dessert at
+                    <span class="blank"></span>
+                </p>
+
+                <div class="map-placeholder">
+                    Add a restaurant Google Map here
+                </div>
+            </div>
+
+        </section>
+
+        <!-- DAY THREE -->
+
+        <section class="day-section">
+
+            <h2 class="day-title">Day 3</h2>
+
+            <div class="itinerary-box">
+                <h3>Breakfast</h3>
+
+                <p>
+                    Have breakfast at
+                    <span class="blank"></span>
+                </p>
+
+                <p>
+                    Address:
+                    <span class="blank"></span>
+                </p>
+
+                <div class="map-placeholder">
+                    Add the breakfast restaurant Google Map here
+                </div>
+            </div>
+
+            <div class="itinerary-box">
+                <h3>Final Day Activities</h3>
+
+                <div class="activity-container">
+
+                    <div class="activity-card">
+                        <h4>Activity One</h4>
+
+                        <p>
+                            Visit:
+                            <span class="small-blank"></span>
+                        </p>
+
+                        <p>
+                            Time:
+                            <span class="small-blank"></span>
+                        </p>
+                    </div>
+
+                    <div class="activity-card">
+                        <h4>Activity Two</h4>
+
+                        <p>
+                            Visit:
+                            <span class="small-blank"></span>
+                        </p>
+
+                        <p>
+                            Time:
+                            <span class="small-blank"></span>
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="map-placeholder">
+                    Add the final activity Google Map here
+                </div>
+            </div>
+
+            <div class="itinerary-box">
+                <h3>Last Meal</h3>
+
+                <p>
+                    Have your final meal at
+                    <span class="blank"></span>
+                </p>
+
+                <p>
+                    Recommended meal:
+                    <span class="blank"></span>
+                </p>
+
+                <p>
+                    Address:
+                    <span class="blank"></span>
+                </p>
+
+                <div class="map-placeholder">
+                    Add the restaurant Google Map here
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        your perfect Bay Area getaway
+    </footer>
+
+</body>
+
+</html>
